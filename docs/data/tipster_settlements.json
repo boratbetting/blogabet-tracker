@@ -1856,5 +1856,54 @@
     "tipster": "Berlin Tips",
     "match": "Norde Volei vs Goias Volei",
     "timestamp": "2026-11-27T20:08:48+00:00"
+  },
+  "816b7929178f": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "",
+    "match": "Combo vs pick",
+    "timestamp": "2026-11-28T15:53:44+00:00"
+  },
+  "6cd759e1752a": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Hurrikaani vs Akaa-Volley",
+    "timestamp": "2026-11-28T15:51:02+00:00"
+  },
+  "1a4ab344b614": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Parnu VK vs VK Ezerzeme/DU",
+    "timestamp": "2026-11-28T15:35:55+00:00"
+  },
+  "5903250292de": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "SI Sorvagur vs Mjolnir Klaksvik",
+    "timestamp": "2026-11-28T10:38:58+00:00"
+  },
+  "92384a56620b": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "SI Sorvagur vs Mjolnir Klaksvik",
+    "timestamp": "2026-11-28T10:38:38+00:00"
+  },
+  "e60ea938bb21": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "SI Sorvagur vs Mjolnir Klaksvik",
+    "timestamp": "2026-11-28T10:38:29+00:00"
+  },
+  "9ce7a1d3da3a": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Asterix AVO (W) vs Bevo Roeselare (W)",
+    "timestamp": "2026-11-28T10:38:10+00:00"
   }
 }
