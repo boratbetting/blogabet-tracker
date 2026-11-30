@@ -1919,5 +1919,40 @@
     "tipster": "Berlin Tips",
     "match": "Velez Sarsfield vs Ferro Carril Oeste",
     "timestamp": "2026-11-29T20:36:19+00:00"
+  },
+  "48fafc5c7eb7": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Odense Volleyball vs ASV Arhusstake: 10/10",
+    "timestamp": "2026-11-30T14:06:07+00:00"
+  },
+  "b54690ab8fd1": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Odense Volleyball vs ASV Arhusstake: 10/10",
+    "timestamp": "2026-11-30T14:03:54+00:00"
+  },
+  "17d34aa9ceb4": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Odense Volleyball vs ASV Arhusstake: 10/10",
+    "timestamp": "2026-11-30T14:01:15+00:00"
+  },
+  "4e7c7a868e14": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "",
+    "match": "Combo vs pick",
+    "timestamp": "2026-11-30T13:43:03+00:00"
+  },
+  "f70b8649b4b6": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Ternan vs IF Fuglafjordur",
+    "timestamp": "2026-11-30T13:39:54+00:00"
   }
 }
