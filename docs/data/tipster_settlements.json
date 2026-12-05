@@ -1954,5 +1954,26 @@
     "tipster": "Berlin Tips",
     "match": "Ternan vs IF Fuglafjordur",
     "timestamp": "2026-11-30T13:39:54+00:00"
+  },
+  "b18933cb5e65": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Bigbank Tartu vs Parnu VK",
+    "timestamp": "2026-12-05T08:26:49+00:00"
+  },
+  "2ddf5ff32ed9": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Mjolnir (W) vs KIF (W)",
+    "timestamp": "2026-12-05T08:08:58+00:00"
+  },
+  "b7473d027bc9": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Mjolnir Klaksvik vs Fleyr",
+    "timestamp": "2026-12-05T07:59:41+00:00"
   }
 }
