@@ -1982,5 +1982,26 @@
     "tipster": "volleyball1",
     "match": "Al Shorta vs Al Ahly",
     "timestamp": "2026-12-05T15:56:13+00:00"
+  },
+  "edf62dbb0bcf": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "ghostface89",
+    "match": "Audentese SG/Noortekoondis (W) vs TK Kaunas VDU (W)",
+    "timestamp": "2026-12-06T09:59:52+00:00"
+  },
+  "4fce21f6585c": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "ghostface89",
+    "match": "Audentese SG/Noortekoondis (W) vs TK Kaunas VDU (W)",
+    "timestamp": "2026-12-06T09:59:40+00:00"
+  },
+  "74a10ba15e6b": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Mr Henryk",
+    "match": "AdU Falcons (W) vs FEU Tamaraws (W)",
+    "timestamp": "2026-12-06T09:24:24+00:00"
   }
 }
