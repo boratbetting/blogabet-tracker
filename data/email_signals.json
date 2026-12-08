@@ -1,5 +1,25 @@
 [
   {
+    "id": "2bd5513ac2ac",
+    "timestamp": "2026-12-08T17:47:42+00:00",
+    "tipster": "volleyball1",
+    "tipster_url": "https://cdn.blogabet.com",
+    "match": "Maccabi Tel Aviv vs Hapoel Arayot Jerusalem",
+    "home": "Maccabi Tel Aviv",
+    "away": "Hapoel Arayot Jerusalem",
+    "pick": "Handicap Maccabi Tel Aviv -8.5 (Set 3 Lines )",
+    "odds": 1.8,
+    "stake": 1,
+    "sport": "Volleyball",
+    "league": "Live",
+    "is_volleyball": true,
+    "is_live": true,
+    "kick_off": "",
+    "bookmaker": "Bet365",
+    "raw_subject": "LIVE pick from volleyball1 for Volleyball / Live",
+    "pick_url": "https://volleyball1.blogabet.com/pick/50766780/maccabi-tel-aviv-hapoel-arayot-jerusalem"
+  },
+  {
     "id": "606fc468d1c2",
     "timestamp": "2026-12-07T17:38:28+00:00",
     "tipster": "Berlin Tips",

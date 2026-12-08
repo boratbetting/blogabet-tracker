@@ -2003,5 +2003,12 @@
     "tipster": "Mr Henryk",
     "match": "AdU Falcons (W) vs FEU Tamaraws (W)",
     "timestamp": "2026-12-06T09:24:24+00:00"
+  },
+  "2bd5513ac2ac": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "volleyball1",
+    "match": "Maccabi Tel Aviv vs Hapoel Arayot Jerusalem",
+    "timestamp": "2026-12-08T17:47:42+00:00"
   }
 }
