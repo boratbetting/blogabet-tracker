@@ -2010,5 +2010,40 @@
     "tipster": "volleyball1",
     "match": "Maccabi Tel Aviv vs Hapoel Arayot Jerusalem",
     "timestamp": "2026-12-08T17:47:42+00:00"
+  },
+  "b139aab7d443": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Berlin Volleys vs Ach Volley Ljubljana",
+    "timestamp": "2026-12-09T17:50:07+00:00"
+  },
+  "0f3c47b84adb": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Fluminense vs Ilhabela",
+    "timestamp": "2026-12-09T17:33:16+00:00"
+  },
+  "6292b9caeec5": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "APAIB vs Club Deportivo Muniz",
+    "timestamp": "2026-12-09T17:32:22+00:00"
+  },
+  "5d381e4cac23": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Noorderkempen (W) vs Sint-Gillis-Waas (W)",
+    "timestamp": "2026-12-09T17:06:35+00:00"
+  },
+  "f3e063ee1680": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Chapeco (W) vs Vila Nova Voleibol (W)",
+    "timestamp": "2026-12-09T16:46:48+00:00"
   }
 }
