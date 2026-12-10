@@ -2045,5 +2045,47 @@
     "tipster": "Berlin Tips",
     "match": "Chapeco (W) vs Vila Nova Voleibol (W)",
     "timestamp": "2026-12-09T16:46:48+00:00"
+  },
+  "9559523d83e4": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "ASPMA Araucaria vs Volei Mania Itaqua SP",
+    "timestamp": "2026-12-09T20:13:36+00:00"
+  },
+  "0be0c5bf394b": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "",
+    "match": "Combo vs pick",
+    "timestamp": "2026-12-09T20:13:24+00:00"
+  },
+  "69ed1bfabc00": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Chapeco (W) vs Vila Nova Voleibol (W)",
+    "timestamp": "2026-12-09T20:12:36+00:00"
+  },
+  "074500e7eb02": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Chapeco (W) vs Vila Nova Voleibol (W)",
+    "timestamp": "2026-12-09T20:12:23+00:00"
+  },
+  "e97c64092860": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Fluminense vs Ilhabela",
+    "timestamp": "2026-12-09T19:58:26+00:00"
+  },
+  "ce31b5e24aa9": {
+    "status": "unmatched",
+    "reason": "not found in BetsAPI",
+    "tipster": "Berlin Tips",
+    "match": "Fluminense vs Ilhabela",
+    "timestamp": "2026-12-09T19:58:11+00:00"
   }
 }
