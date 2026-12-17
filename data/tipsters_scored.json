@@ -48,7 +48,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345638+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819853+00:00"
   },
   {
     "name": "TraderBG",
@@ -98,7 +98,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345765+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819965+00:00"
   },
   {
     "name": "ValueHunter_CZ",
@@ -149,7 +149,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345672+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819880+00:00"
   },
   {
     "name": "HT Tipster",
@@ -197,7 +197,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345799+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819998+00:00"
   },
   {
     "name": "EarlyBird_DE",
@@ -253,7 +253,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345688+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819894+00:00"
   },
   {
     "name": "Mr Henryk",
@@ -324,7 +324,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345733+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819934+00:00"
   },
   {
     "name": "deadthinker",
@@ -375,7 +375,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345777+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819976+00:00"
   },
   {
     "name": "VALUEDADDY",
@@ -425,7 +425,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345791+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819988+00:00"
   },
   {
     "name": "Pacorie1977",
@@ -475,7 +475,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345717+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819920+00:00"
   },
   {
     "name": "ChePicks",
@@ -531,7 +531,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345707+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819911+00:00"
   },
   {
     "name": "ghostface89",
@@ -568,9 +568,9 @@
     "grade": "F",
     "red_flags": [
       "EXTREME_YIELD",
-      "LIVE_UNVERIFIED",
+      "SOFT_ONLY_EDGE",
       "UNVERIFIED",
-      "SOFT_ONLY_EDGE"
+      "LIVE_UNVERIFIED"
     ],
     "trend_status": "declining",
     "trend_text": "⚠️ 3M below all-time — reverting to mean",
@@ -584,7 +584,7 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345744+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.819944+00:00"
   },
   {
     "name": "volleyball1",
@@ -620,9 +620,9 @@
     "score": 29,
     "grade": "F",
     "red_flags": [
-      "EXTREME_YIELD",
+      "TINY_SAMPLE",
       "SOFT_ONLY_EDGE",
-      "TINY_SAMPLE"
+      "EXTREME_YIELD"
     ],
     "trend_status": "declining",
     "trend_text": "⚠️ 3M below all-time — reverting to mean",
@@ -636,6 +636,6 @@
         "yield": null
       }
     ],
-    "analyzed_at": "2026-12-16T16:27:07.345812+00:00"
+    "analyzed_at": "2026-12-17T12:01:00.820007+00:00"
   }
 ]
